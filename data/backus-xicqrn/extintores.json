@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-25",
+  "actualizado": "2026-11-30",
   "extintores": [
     {
       "id": "EXT-001",
@@ -31,10 +31,10 @@
       "responsable": "Manuel",
       "fabricacion": "2026-11-14",
       "recarga": "2026-11-07",
-      "vencimiento": "2026-11-24",
+      "vencimiento": "2027-01-28",
       "horaVenc": "",
       "notas": "Manipulación cuidadosa",
-      "actualizado": "2026-11-24",
+      "actualizado": "2026-11-30",
       "mapa": "mapas/backusejemplo.svg",
       "mapaX": 29,
       "mapaY": 31.2
